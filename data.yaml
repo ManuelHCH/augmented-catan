@@ -1,0 +1,13 @@
+train: ../Catan-Tiles-1/train/images
+val: ../Catan-Tiles-1/valid/images
+test: ../Catan-Tiles-1/test/images
+
+nc: 7
+names: ['Bricks', 'Catan-Tiles', 'Dessert', 'Farmland', 'Forests', 'Mountains', 'Plains']
+
+roboflow:
+  workspace: catan-tiles
+  project: catan-tiles-7e7lr
+  version: 1
+  license: Private
+  url: https://app.roboflow.com/catan-tiles/catan-tiles-7e7lr/1
